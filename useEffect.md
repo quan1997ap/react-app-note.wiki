@@ -1,19 +1,46 @@
 ### 2. useEffect 
 ```   
- // State
- const [fullName, setFullName] = useState({name: 'name', familyName: 'family'});
- const [title,setTitle] = useState('useEffect() in Hooks');
+import React, { useState, useEffect } from 'react';
+import './style.scss';
 
- useEffect(() => {
-        console.log('useEffect has been called!');
-        setFullName({name:'TrungHC',familyName: 'HCT'});
+export const ListTopic = () => {
+    const [user, setUserInfo] =  useState({name: 'quan', age: '12'});
 
-      // return 1 function, sẽ được gọi ngay trước khi componentWillUnmount
-      return () => {
-         window.removeEventListener('click', clicked)
-      }
+    /*
+     React chạy các effects sau mỗi render — bao gồm lần render đầu tiên
+     Tham số t3
+     [user.name] = Chỉ chạy useEffect khi user.name đổi
+     [] = useEffect sẽ k chạy
+     Bỏ trống chạy khi bất kì một state nào đổi
+    */
+    useEffect( () => {
+        console.log( 'useEffect for name' ,user)
+    }, [user.name])
 
- }, [fullName.name] );
+    useEffect( () => {
+        console.log( 'useEffect for name + age' ,user);
+        // return 1 function, sẽ được gọi ngay trước khi componentWillUnmount
+        return () => {
+            console.log('componentWillUnmount')
+        }
+    }, [])
+
+    // thay đổi thông tin user
+    const changeUserInfo = () => {
+        setUserInfo({name: 'quan' + Math.random(), age: Math.random()})
+    }
+
+    return (
+        <div>
+            <h3>list</h3>
+            <button className='button-custom'
+             onClick={() => changeUserInfo() }>
+               {user?.name} -  {user?.age}
+            </button>
+        </div>
+    );
+    
+} 
 ```
 
 * 1. Tham số thứ 1. Function sẽ thực hiện khi gọi setState
