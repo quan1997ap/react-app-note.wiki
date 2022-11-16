@@ -4,7 +4,6 @@
  const [fullName, setFullName] = useState({name: 'name', familyName: 'family'});
  const [title,setTitle] = useState('useEffect() in Hooks');
 
-```
  useEffect(() => {
         console.log('useEffect has been called!');
         setFullName({name:'TrungHC',familyName: 'HCT'});
