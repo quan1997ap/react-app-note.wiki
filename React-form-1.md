@@ -100,7 +100,6 @@ export const DetailTopic = () => {
         initialValues.email = "new usernam";
         formik.initialValues.password = "new pass";
         console.log(formik)
-        formik.setFieldTouched('loginUsername', true, true);
     }}
     >
         Set form value
