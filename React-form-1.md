@@ -82,3 +82,27 @@ export const DetailTopic = () => {
     );
 }
 ```
+
+## Set form value
+- Set trucw
+```
+    const initialValues = {
+        email: 'foobar@example.com',
+        password: 'foobar',
+    };
+    // console.log(topicId)
+    const formik = useFormik({
+        initialValues
+    });
+
+    <Button color="primary" variant="contained" fullWidth type="submit"
+        onClick={ () => {
+        initialValues.email = "new usernam";
+        formik.initialValues.password = "new pass";
+        console.log(formik)
+        formik.setFieldTouched('loginUsername', true, true);
+    }}
+    >
+        Set form value
+    </Button>
+```
