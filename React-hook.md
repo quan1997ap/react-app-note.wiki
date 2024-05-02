@@ -1,4 +1,5 @@
 https://vi.reactjs.org/docs/hooks-overview.html
+
 ## Quy tắc chung
 
 - Chỉ gọi Hooks trên cùng. Không gọi Hooks bên trong vòng lặp, điều kiện, hoặc các hàm lồng nhau.
