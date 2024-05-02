@@ -1,3 +1,5 @@
+## Sử dụng
+
 **useEffect** cho phép chúng ta sử lý logic trong lifecycle methods(  hàm sẽ được gọi mỗi khi có gì đó ảnh hưởng đến components = **componentDidMount** + **componentDidUpdate** )
 
 ```   
