@@ -12,3 +12,6 @@
 
 ### **3. React Hook**
 > * [useEffect](https://github.com/quan1997ap/react-app-note/wiki/useEffect)
+
+### **4. Config Webpack**
+https://github.com/quan1997ap/react-app-note/wiki/Webpack
