@@ -1,3 +1,5 @@
+**useEffect** cho phép chúng ta sử lý logic trong lifecycle methods(  hàm sẽ được gọi mỗi khi có gì đó ảnh hưởng đến components = **componentDidMount** + **componentDidUpdate** )
+
 ```   
 import React, { useState, useEffect } from 'react';
 import './style.scss';
@@ -42,8 +44,8 @@ export const ListTopic = () => {
 } 
 ```
 
-* 1. Tham số thứ 1. Function sẽ thực hiện khi gọi setState
-* 2. Tham số thứ 2. useEffect Sẽ thực hiện khi state nào thay đổi
-* 3. useEffect return function ( ~ componentWillUnmount ) . Function này sẽ thực thi trước khi mà component đó được Unmount.
+1. Tham số thứ 1. Function sẽ thực hiện khi gọi setState
+2. Tham số thứ 2. useEffect Sẽ thực hiện khi state nào thay đổi
+3. useEffect return function ( ~ componentWillUnmount ) . Function này sẽ thực thi trước khi mà component đó được Unmount.
 
 Như vậy hàm useEffect() chỉ được gọi 2 lần: 1 lần khi render components, 1 lần khi set name thành "TrungHC".
